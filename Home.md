@@ -1,0 +1,1 @@
+This game is a simple puzzle game made using Adobe Flash CS5. The aim of this game was to make a game that uses a number grid to make a maze. This was my first game made using a number grid as the basis for the game. In this game the grid is hard coded into the .FLA file. This game was also made during the Sophomore year of college.
